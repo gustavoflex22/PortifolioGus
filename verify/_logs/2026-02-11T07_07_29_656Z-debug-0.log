@@ -1,0 +1,18 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.3
+2 info using node@v22.20.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/gustavofelex/Downloads/portifolio gus/.npmrc
+5 silly config load:file:/Users/gustavofelex/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install" "--loglevel" "verbose"
+9 verbose logfile logs-max:10 dir:/Users/gustavofelex/Downloads/portifolio gus/verify/_logs/2026-02-11T07_07_29_656Z-
+10 verbose logfile /Users/gustavofelex/Downloads/portifolio gus/verify/_logs/2026-02-11T07_07_29_656Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest @hookform/resolvers@^3.9.1
+15 silly packumentCache full:https://registry.npmjs.org/@hookform%2fresolvers cache-miss
+16 http fetch GET https://registry.npmjs.org/@hookform%2fresolvers attempt 1 failed with ENOTFOUND
+17 http fetch GET https://registry.npmjs.org/@hookform%2fresolvers attempt 2 failed with ENOTFOUND

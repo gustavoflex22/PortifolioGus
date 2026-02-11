@@ -1,0 +1,255 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.3
+2 info using node@v22.20.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/gustavofelex/Downloads/portifolio gus/.npmrc
+5 silly config load:file:/Users/gustavofelex/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install"
+9 verbose logfile logs-max:10 dir:/Users/gustavofelex/Downloads/portifolio gus/verify/_logs/2026-02-11T07_11_56_353Z-
+10 verbose logfile /Users/gustavofelex/Downloads/portifolio gus/verify/_logs/2026-02-11T07_11_56_353Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest @hookform/resolvers@^3.9.1
+15 silly packumentCache full:https://registry.npmjs.org/@hookform%2fresolvers cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@hookform%2fresolvers 215ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/@hookform%2fresolvers set size:undefined disposed:false
+18 silly fetch manifest react-hook-form@^7.54.1
+19 silly packumentCache full:https://registry.npmjs.org/react-hook-form cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/react-hook-form 659ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/react-hook-form set size:undefined disposed:false
+22 silly fetch manifest react@19.2.3
+23 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/react 946ms (cache miss)
+25 silly packumentCache full:https://registry.npmjs.org/react set size:undefined disposed:false
+26 silly fetch manifest @radix-ui/react-accordion@1.2.2
+27 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-accordion cache-miss
+28 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-accordion 114ms (cache miss)
+29 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-accordion set size:undefined disposed:false
+30 silly fetch manifest @types/react@19.2.7
+31 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/@types%2freact 154ms (cache miss)
+33 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:undefined disposed:false
+34 silly fetch manifest @types/react-dom@19.2.3
+35 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom cache-miss
+36 http fetch GET 200 https://registry.npmjs.org/@types%2freact-dom 228ms (cache miss)
+37 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom set size:undefined disposed:false
+38 silly fetch manifest react-dom@19.2.3
+39 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+40 http fetch GET 200 https://registry.npmjs.org/react-dom 494ms (cache miss)
+41 silly packumentCache full:https://registry.npmjs.org/react-dom set size:undefined disposed:false
+42 silly fetch manifest @radix-ui/react-alert-dialog@1.1.4
+43 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-alert-dialog cache-miss
+44 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-alert-dialog 144ms (cache miss)
+45 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-alert-dialog set size:undefined disposed:false
+46 silly fetch manifest @radix-ui/react-aspect-ratio@1.1.1
+47 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-aspect-ratio cache-miss
+48 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-aspect-ratio 267ms (cache miss)
+49 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-aspect-ratio set size:undefined disposed:false
+50 silly fetch manifest @radix-ui/react-avatar@1.1.2
+51 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-avatar cache-miss
+52 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-avatar 107ms (cache miss)
+53 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-avatar set size:undefined disposed:false
+54 silly fetch manifest @radix-ui/react-checkbox@1.1.3
+55 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-checkbox cache-miss
+56 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-checkbox 101ms (cache miss)
+57 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-checkbox set size:undefined disposed:false
+58 silly fetch manifest @radix-ui/react-collapsible@1.1.2
+59 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-collapsible cache-miss
+60 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-collapsible 111ms (cache miss)
+61 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-collapsible set size:undefined disposed:false
+62 silly fetch manifest @radix-ui/react-context-menu@2.2.4
+63 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-context-menu cache-miss
+64 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-context-menu 110ms (cache miss)
+65 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-context-menu set size:undefined disposed:false
+66 silly fetch manifest @radix-ui/react-dialog@1.1.4
+67 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-dialog cache-miss
+68 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-dialog 152ms (cache miss)
+69 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-dialog set size:undefined disposed:false
+70 silly fetch manifest @radix-ui/react-dropdown-menu@2.1.4
+71 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-dropdown-menu cache-miss
+72 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-dropdown-menu 117ms (cache miss)
+73 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-dropdown-menu set size:undefined disposed:false
+74 silly fetch manifest @radix-ui/react-hover-card@1.1.4
+75 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-hover-card cache-miss
+76 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-hover-card 94ms (cache miss)
+77 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-hover-card set size:undefined disposed:false
+78 silly fetch manifest @radix-ui/react-label@2.1.1
+79 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-label cache-miss
+80 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-label 92ms (cache miss)
+81 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-label set size:undefined disposed:false
+82 silly fetch manifest @radix-ui/react-menubar@1.1.4
+83 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-menubar cache-miss
+84 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-menubar 64ms (cache miss)
+85 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-menubar set size:undefined disposed:false
+86 silly fetch manifest @radix-ui/react-navigation-menu@1.2.3
+87 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-navigation-menu cache-miss
+88 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-navigation-menu 93ms (cache miss)
+89 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-navigation-menu set size:undefined disposed:false
+90 silly fetch manifest @radix-ui/react-popover@1.1.4
+91 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-popover cache-miss
+92 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-popover 103ms (cache miss)
+93 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-popover set size:undefined disposed:false
+94 silly fetch manifest @radix-ui/react-progress@1.1.1
+95 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-progress cache-miss
+96 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-progress 120ms (cache miss)
+97 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-progress set size:undefined disposed:false
+98 silly fetch manifest @radix-ui/react-radio-group@1.2.2
+99 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-radio-group cache-miss
+100 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-radio-group 131ms (cache miss)
+101 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-radio-group set size:undefined disposed:false
+102 silly fetch manifest @radix-ui/react-scroll-area@1.2.2
+103 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-scroll-area cache-miss
+104 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-scroll-area 324ms (cache miss)
+105 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-scroll-area set size:undefined disposed:false
+106 silly fetch manifest @radix-ui/react-select@2.1.4
+107 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-select cache-miss
+108 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-select 135ms (cache miss)
+109 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-select set size:undefined disposed:false
+110 silly fetch manifest @radix-ui/react-separator@1.1.1
+111 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-separator cache-miss
+112 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-separator 105ms (cache miss)
+113 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-separator set size:undefined disposed:false
+114 silly fetch manifest @radix-ui/react-slider@1.2.2
+115 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-slider cache-miss
+116 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-slider 103ms (cache miss)
+117 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-slider set size:undefined disposed:false
+118 silly fetch manifest @radix-ui/react-slot@1.1.1
+119 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-slot cache-miss
+120 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-slot 78ms (cache miss)
+121 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-slot set size:undefined disposed:false
+122 silly fetch manifest @radix-ui/react-switch@1.1.2
+123 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-switch cache-miss
+124 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-switch 124ms (cache miss)
+125 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-switch set size:undefined disposed:false
+126 silly fetch manifest @radix-ui/react-tabs@1.1.2
+127 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-tabs cache-miss
+128 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-tabs 101ms (cache miss)
+129 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-tabs set size:undefined disposed:false
+130 silly fetch manifest @radix-ui/react-toast@1.2.4
+131 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-toast cache-miss
+132 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-toast 88ms (cache miss)
+133 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-toast set size:undefined disposed:false
+134 silly fetch manifest @radix-ui/react-toggle@1.1.1
+135 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-toggle cache-miss
+136 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-toggle 99ms (cache miss)
+137 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-toggle set size:undefined disposed:false
+138 silly fetch manifest @radix-ui/react-toggle-group@1.1.1
+139 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-toggle-group cache-miss
+140 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-toggle-group 99ms (cache miss)
+141 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-toggle-group set size:undefined disposed:false
+142 silly fetch manifest @radix-ui/react-tooltip@1.1.6
+143 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-tooltip cache-miss
+144 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-tooltip 141ms (cache miss)
+145 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-tooltip set size:undefined disposed:false
+146 silly fetch manifest autoprefixer@^10.4.20
+147 silly packumentCache full:https://registry.npmjs.org/autoprefixer cache-miss
+148 http fetch GET 200 https://registry.npmjs.org/autoprefixer 76ms (cache miss)
+149 silly packumentCache full:https://registry.npmjs.org/autoprefixer set size:undefined disposed:false
+150 silly fetch manifest postcss@^8.5
+151 silly packumentCache full:https://registry.npmjs.org/postcss cache-miss
+152 http fetch GET 200 https://registry.npmjs.org/postcss 84ms (cache miss)
+153 silly packumentCache full:https://registry.npmjs.org/postcss set size:undefined disposed:false
+154 silly fetch manifest class-variance-authority@^0.7.1
+155 silly packumentCache full:https://registry.npmjs.org/class-variance-authority cache-miss
+156 http fetch GET 200 https://registry.npmjs.org/class-variance-authority 42ms (cache miss)
+157 silly packumentCache full:https://registry.npmjs.org/class-variance-authority set size:undefined disposed:false
+158 silly fetch manifest clsx@^2.1.1
+159 silly packumentCache full:https://registry.npmjs.org/clsx cache-miss
+160 http fetch GET 200 https://registry.npmjs.org/clsx 39ms (cache miss)
+161 silly packumentCache full:https://registry.npmjs.org/clsx set size:undefined disposed:false
+162 silly fetch manifest cmdk@1.1.1
+163 silly packumentCache full:https://registry.npmjs.org/cmdk cache-miss
+164 http fetch GET 200 https://registry.npmjs.org/cmdk 232ms (cache miss)
+165 silly packumentCache full:https://registry.npmjs.org/cmdk set size:undefined disposed:false
+166 silly fetch manifest date-fns@4.1.0
+167 silly packumentCache full:https://registry.npmjs.org/date-fns cache-miss
+168 http fetch GET 200 https://registry.npmjs.org/date-fns 163ms (cache miss)
+169 silly packumentCache full:https://registry.npmjs.org/date-fns set size:undefined disposed:false
+170 silly fetch manifest embla-carousel-react@8.5.1
+171 silly packumentCache full:https://registry.npmjs.org/embla-carousel-react cache-miss
+172 http fetch GET 200 https://registry.npmjs.org/embla-carousel-react 288ms (cache miss)
+173 silly packumentCache full:https://registry.npmjs.org/embla-carousel-react set size:undefined disposed:false
+174 silly fetch manifest input-otp@1.4.1
+175 silly packumentCache full:https://registry.npmjs.org/input-otp cache-miss
+176 http fetch GET 200 https://registry.npmjs.org/input-otp 246ms (cache miss)
+177 silly packumentCache full:https://registry.npmjs.org/input-otp set size:undefined disposed:false
+178 silly fetch manifest lucide-react@^0.544.0
+179 silly packumentCache full:https://registry.npmjs.org/lucide-react cache-miss
+180 http fetch GET 200 https://registry.npmjs.org/lucide-react 195ms (cache miss)
+181 silly packumentCache full:https://registry.npmjs.org/lucide-react set size:undefined disposed:false
+182 silly fetch manifest next@16.1.6
+183 silly packumentCache full:https://registry.npmjs.org/next cache-miss
+184 http fetch GET 200 https://registry.npmjs.org/next 1409ms (cache miss)
+185 silly packumentCache full:https://registry.npmjs.org/next set size:undefined disposed:false
+186 silly fetch manifest @opentelemetry/api@^1.1.0
+187 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi cache-miss
+188 http fetch GET 200 https://registry.npmjs.org/@opentelemetry%2fapi 87ms (cache miss)
+189 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi set size:undefined disposed:false
+190 silly fetch manifest @playwright/test@^1.51.1
+191 silly packumentCache full:https://registry.npmjs.org/@playwright%2ftest cache-miss
+192 http fetch GET 200 https://registry.npmjs.org/@playwright%2ftest 630ms (cache miss)
+193 silly packumentCache full:https://registry.npmjs.org/@playwright%2ftest set size:undefined disposed:false
+194 silly fetch manifest babel-plugin-react-compiler@*
+195 silly packumentCache full:https://registry.npmjs.org/babel-plugin-react-compiler cache-miss
+196 http fetch GET 200 https://registry.npmjs.org/babel-plugin-react-compiler 87ms (cache miss)
+197 silly packumentCache full:https://registry.npmjs.org/babel-plugin-react-compiler set size:undefined disposed:false
+198 silly fetch manifest sass@^1.3.0
+199 silly packumentCache full:https://registry.npmjs.org/sass cache-miss
+200 http fetch GET 200 https://registry.npmjs.org/sass 160ms (cache miss)
+201 silly packumentCache full:https://registry.npmjs.org/sass set size:undefined disposed:false
+202 silly fetch manifest next-themes@^0.4.6
+203 silly packumentCache full:https://registry.npmjs.org/next-themes cache-miss
+204 http fetch GET 200 https://registry.npmjs.org/next-themes 65ms (cache miss)
+205 silly packumentCache full:https://registry.npmjs.org/next-themes set size:undefined disposed:false
+206 silly fetch manifest react-day-picker@8.10.1
+207 silly packumentCache full:https://registry.npmjs.org/react-day-picker cache-miss
+208 http fetch GET 200 https://registry.npmjs.org/react-day-picker 284ms (cache miss)
+209 silly packumentCache full:https://registry.npmjs.org/react-day-picker set size:undefined disposed:false
+210 silly fetch manifest date-fns@^2.28.0 || ^3.0.0
+211 silly packumentCache full:https://registry.npmjs.org/date-fns cache-miss
+212 http cache https://registry.npmjs.org/date-fns 14ms (cache hit)
+213 silly packumentCache full:https://registry.npmjs.org/date-fns set size:3443779 disposed:false
+214 verbose stack Error: unable to resolve dependency tree
+214 verbose stack     at #failPeerConflict (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:1363:25)
+214 verbose stack     at #loadPeerSet (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:1329:33)
+214 verbose stack     at async #buildDepStep (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:904:11)
+214 verbose stack     at async Arborist.buildIdealTree (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:181:7)
+214 verbose stack     at async Promise.all (index 1)
+214 verbose stack     at async Arborist.reify (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:131:5)
+214 verbose stack     at async Install.exec (/usr/local/lib/node_modules/npm/lib/commands/install.js:150:5)
+214 verbose stack     at async Npm.exec (/usr/local/lib/node_modules/npm/lib/npm.js:207:9)
+214 verbose stack     at async module.exports (/usr/local/lib/node_modules/npm/lib/cli/entry.js:74:5)
+215 error code ERESOLVE
+216 error ERESOLVE unable to resolve dependency tree
+217 error
+218 error While resolving: my-project@0.1.0
+218 error Found: date-fns@4.1.0[2m[22m
+218 error [2mnode_modules/date-fns[22m
+218 error   date-fns@"4.1.0" from the root project
+218 error
+218 error Could not resolve dependency:
+218 error [95mpeer[39m date-fns@"^2.28.0 || ^3.0.0" from react-day-picker@8.10.1[2m[22m
+218 error [2mnode_modules/react-day-picker[22m
+218 error   react-day-picker@"8.10.1" from the root project
+218 error
+218 error Fix the upstream dependency conflict, or retry
+218 error this command with --force or --legacy-peer-deps
+218 error to accept an incorrect (and potentially broken) dependency resolution.
+219 error
+219 error
+219 error For a full report see:
+219 error /Users/gustavofelex/Downloads/portifolio gus/verify/_logs/2026-02-11T07_11_56_353Z-eresolve-report.txt
+220 silly unfinished npm timer reify 1770793916574
+221 silly unfinished npm timer reify:loadTrees 1770793916575
+222 silly unfinished npm timer idealTree:buildDeps 1770793916581
+223 silly unfinished npm timer idealTree:#root 1770793916581
+224 verbose cwd /Users/gustavofelex/Downloads/portifolio gus
+225 verbose os Darwin 24.6.0
+226 verbose node v22.20.0
+227 verbose npm  v10.9.3
+228 verbose exit 1
+229 verbose code 1
+230 error A complete log of this run can be found in: /Users/gustavofelex/Downloads/portifolio gus/verify/_logs/2026-02-11T07_11_56_353Z-debug-0.log
